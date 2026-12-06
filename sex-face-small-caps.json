@@ -1,0 +1,25 @@
+{
+  "spec": 1,
+  "name": "Sex Face Small Caps",
+  "previewText": "Sex Face Small Caps — custom Discord interface font.",
+  "main": {
+    "ABCGintoNord-ExtraBold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-Bold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-BoldItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-ExtraBold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-ExtraBoldItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-Medium": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-MediumItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-Normal": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-NormalItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-Semibold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "ggsans-SemiboldItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-Bold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-ExtraBold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-Medium": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-Normal": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-NormalItalic": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "NotoSans-Semibold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1",
+    "SourceCodePro-Semibold": "https://github.com/aimmyaim/kettu-font-packs/raw/refs/heads/main/Sex%20Face%20Small%20Caps.ttf?raw=1"
+  }
+}
